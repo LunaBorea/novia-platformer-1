@@ -36,6 +36,8 @@ var wall_jump_control_locked_until := -INF
 var last_direction := 1 # -1 = left, 1 = right
 var last_wall_normal := Vector2.ZERO
 
+@onready var sfx_jump: AudioStreamPlayer2D = $sfx_jump
+@onready var sfx_walk: AudioStreamPlayer2D = $sfx_walk
 
 func _physics_process(delta: float) -> void:
 	var now := Time.get_ticks_msec() / 1000.0
@@ -104,6 +106,7 @@ func _physics_process(delta: float) -> void:
 		last_grounded_time = -INF
 		last_jump_pressed_time = -INF
 		_play_animation("jump")
+		sfx_jump.play()
 	elif jump_is_buffered and _can_use_saved_wall():
 		# The wall normal points away from the wall, so its X value
 		# gives the direction to kick.
@@ -114,6 +117,7 @@ func _physics_process(delta: float) -> void:
 		last_grounded_time = -INF
 		wall_jump_control_locked_until = now + wall_jump_control_lock_time
 		_play_animation("jump")
+		sfx_jump.play()
 
 	if Input.is_action_just_released("Up") and velocity.y < 0.0:
 		velocity.y *= jump_cut_multiplier
@@ -147,3 +151,11 @@ func _play_animation(animation_name: StringName) -> void:
 func _on_area_2d_body_entered(body):
 	if body is CharacterBody2D:
 		get_tree().paused = true
+
+
+func _on_animated_sprite_2d_frame_changed() -> void:
+	if not is_on_floor():
+		return
+	if animated_sprite.animation == "walk":
+		if animated_sprite.frame == 1 or animated_sprite.frame == 3:
+			sfx_walk.play()

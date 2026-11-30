@@ -36,7 +36,7 @@ outline_color = Color(0, 0, 0, 1)
 
 [node name="Player" parent="." unique_id=456008934 instance=ExtResource("1_bo1nx")]
 unique_name_in_owner = true
-position = Vector2(112, 508)
+position = Vector2(101, 500)
 
 [node name="Level" type="Node2D" parent="." unique_id=1057792984]
 
@@ -1008,6 +1008,215 @@ rotation = -1.5707964
 
 [node name="Objects" type="Node2D" parent="." unique_id=1894197058]
 
+[node name="GamerPaint" type="Node2D" parent="Objects" unique_id=227715397]
+
+[node name="ColorRect17" type="ColorRect" parent="Objects/GamerPaint" unique_id=464751319]
+offset_left = 1760.0
+offset_top = 247.0
+offset_right = 1800.0
+offset_bottom = 270.63638
+scale = Vector2(0.52, 2.2000024)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect18" type="ColorRect" parent="Objects/GamerPaint" unique_id=1311864320]
+offset_left = 1760.0
+offset_top = 299.0
+offset_right = 1785.0039
+offset_bottom = 321.49963
+scale = Vector2(0.11998044, 0.4000049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect19" type="ColorRect" parent="Objects/GamerPaint" unique_id=838073357]
+offset_left = 1766.0
+offset_top = 298.99997
+offset_right = 1799.3389
+offset_bottom = 380.24756
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect20" type="ColorRect" parent="Objects/GamerPaint" unique_id=1213412294]
+offset_left = 1762.0001
+offset_top = 244.0
+offset_right = 1887.0197
+offset_bottom = 262.74954
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect21" type="ColorRect" parent="Objects/GamerPaint" unique_id=18421614]
+offset_left = 1773.0
+offset_top = 298.99997
+offset_right = 1789.6699
+offset_bottom = 330.24902
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect22" type="ColorRect" parent="Objects/GamerPaint" unique_id=1745682003]
+offset_left = 1778.0
+offset_top = 299.0
+offset_right = 1794.6699
+offset_bottom = 348.99854
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect23" type="ColorRect" parent="Objects/GamerPaint" unique_id=1341675038]
+offset_left = 1774.0
+offset_top = 307.0
+offset_right = 1790.6699
+offset_bottom = 319.49976
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect24" type="ColorRect" parent="Objects/GamerPaint" unique_id=120846215]
+offset_left = 1764.0
+offset_top = 314.00003
+offset_right = 1780.6699
+offset_bottom = 326.49976
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect25" type="ColorRect" parent="Objects/GamerPaint" unique_id=2130539743]
+offset_left = 1761.0
+offset_top = 310.0
+offset_right = 1777.6699
+offset_bottom = 322.49973
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect10" type="ColorRect" parent="Objects/GamerPaint" unique_id=669479523]
+offset_left = 1703.0
+offset_top = 381.29453
+offset_right = 1736.3398
+offset_bottom = 494.9303
+rotation = -0.59015584
+scale = Vector2(0.10302499, 0.14417496)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect11" type="ColorRect" parent="Objects/GamerPaint" unique_id=398341673]
+offset_left = 1704.0
+offset_top = 363.2946
+offset_right = 1737.3398
+offset_bottom = 532.03955
+rotation = 0.042915434
+scale = Vector2(0.10014566, 0.10336827)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect12" type="ColorRect" parent="Objects/GamerPaint" unique_id=1546805533]
+offset_left = 1709.6049
+offset_top = 351.2523
+offset_right = 1742.9447
+offset_bottom = 444.50262
+rotation = 0.45485866
+scale = Vector2(0.10302499, 0.14417496)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect13" type="ColorRect" parent="Objects/GamerPaint" unique_id=875079059]
+offset_left = 1703.9996
+offset_top = 346.29453
+offset_right = 1883.4293
+offset_bottom = 383.9127
+rotation = 0.45485866
+scale = Vector2(0.10302499, 0.06343278)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect14" type="ColorRect" parent="Objects/GamerPaint" unique_id=2146864206]
+offset_left = 1708.434
+offset_top = 345.81027
+offset_right = 1814.5609
+offset_bottom = 383.42844
+rotation = 0.45485866
+scale = Vector2(0.10302499, 0.06343278)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect15" type="ColorRect" parent="Objects/GamerPaint" unique_id=1159739651]
+offset_left = 1711.6783
+offset_top = 344.98883
+offset_right = 1767.9518
+offset_bottom = 383.27936
+rotation = 0.45485866
+scale = Vector2(0.10302499, 0.06343278)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect16" type="ColorRect" parent="Objects/GamerPaint" unique_id=1730407607]
+offset_left = 1714.598
+offset_top = 344.0
+offset_right = 1733.5277
+offset_bottom = 382.29053
+rotation = 0.45485866
+scale = Vector2(0.10302499, 0.06343278)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect" type="ColorRect" parent="Objects/GamerPaint" unique_id=307842388]
+offset_left = 1760.0
+offset_top = 433.0
+offset_right = 1800.0
+offset_bottom = 456.63638
+scale = Vector2(0.52, 2.2000024)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect2" type="ColorRect" parent="Objects/GamerPaint" unique_id=990723371]
+offset_left = 1760.0
+offset_top = 485.0
+offset_right = 1785.0039
+offset_bottom = 507.49963
+scale = Vector2(0.11998044, 0.4000049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect3" type="ColorRect" parent="Objects/GamerPaint" unique_id=884906443]
+offset_left = 1766.0
+offset_top = 484.99997
+offset_right = 1799.3389
+offset_bottom = 566.24756
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect9" type="ColorRect" parent="Objects/GamerPaint" unique_id=1542461548]
+offset_left = 1762.0001
+offset_top = 430.0
+offset_right = 1887.0197
+offset_bottom = 448.74954
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect4" type="ColorRect" parent="Objects/GamerPaint" unique_id=1273955617]
+offset_left = 1773.0
+offset_top = 484.99997
+offset_right = 1789.6699
+offset_bottom = 516.249
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect8" type="ColorRect" parent="Objects/GamerPaint" unique_id=867486967]
+offset_left = 1778.0
+offset_top = 485.0
+offset_right = 1794.6699
+offset_bottom = 534.99854
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect5" type="ColorRect" parent="Objects/GamerPaint" unique_id=1183379042]
+offset_left = 1774.0
+offset_top = 493.0
+offset_right = 1790.6699
+offset_bottom = 505.49976
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect6" type="ColorRect" parent="Objects/GamerPaint" unique_id=941396184]
+offset_left = 1764.0
+offset_top = 500.00003
+offset_right = 1780.6699
+offset_bottom = 512.49976
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
+[node name="ColorRect7" type="ColorRect" parent="Objects/GamerPaint" unique_id=788010096]
+offset_left = 1761.0
+offset_top = 496.0
+offset_right = 1777.6699
+offset_bottom = 508.49973
+scale = Vector2(0.11998044, 0.1600049)
+color = Color(0.98, 0.8663201, 0.41160002, 0.6431373)
+
 [node name="Door" type="StaticBody2D" parent="Objects" unique_id=1645302802]
 position = Vector2(2000, 160)
 scale = Vector2(0.5, 2.5)
@@ -1021,7 +1230,7 @@ script = ExtResource("3_kry3j")
 scale = Vector2(0.25, 0.25)
 hframes = 2
 
-[node name="Interactable" type="Area2D" parent="Objects/Door/LevelInteract" unique_id=1428330449]
+[node name="Interactable" type="Area2D" parent="Objects/Door/LevelInteract" unique_id=1428330449 groups=["DoorTitle"]]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("6_ynf5e")
