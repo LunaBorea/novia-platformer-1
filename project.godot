@@ -15,10 +15,18 @@ run/main_scene="uid://b4qjuag37e7de"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+FpsSystem="*uid://2cqxa7q05v3e"
+
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/energy_saver/plugin.cfg")
 
 [global_group]
 
